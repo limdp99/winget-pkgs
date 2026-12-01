@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airpix
+PackageVersion: 1.4.1
+PackageLocale: en-US
+Publisher: DoubleHash
+PublisherUrl: https://doublehash.app
+PublisherSupportUrl: https://airpix.telloo.io/feedback
+PrivacyUrl: https://doublehash.app/airpix/privacy
+PackageName: Airpix
+PackageUrl: https://doublehash.app/airpix
+License: Proprietary
+LicenseUrl: https://doublehash.app/airpix/terms
+Copyright: Copyright (c) DoubleHash
+ShortDescription: "A tiny, instant-start image editor: crop to any size preset, add layers, text and arrows, export."
+Description: "Airpix opens in a blink. Paste a screenshot, crop it to a preset (Steam capsule, YouTube thumbnail, Instagram, 16:9), drop a logo or an arrow on top, and copy or export. Layers, text, shapes, mosaic, colour adjustments, resize/rotate, PSD import. Fully offline, no account, no ads."
+Tags:
+  - image-editor
+  - crop
+  - resize
+  - layers
+  - screenshot
+  - thumbnail
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
