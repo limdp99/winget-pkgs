@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airpix
+PackageVersion: 1.4.3
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: airpix.exe
+    PortableCommandAlias: airpix
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/limdp99/air-downloads/releases/download/airpix/Airpix-1.4.3-win64.zip
+    InstallerSha256: DBA7F8E91AA816695EB639E55250C2F03FD9451DC7D3000C5D8F23E078E34EA5
+ManifestType: installer
+ManifestVersion: 1.10.0
