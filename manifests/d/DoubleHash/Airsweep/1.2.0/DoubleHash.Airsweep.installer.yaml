@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airsweep
+PackageVersion: 1.2.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: airsweep.exe
+    PortableCommandAlias: airsweep
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/limdp99/air-downloads/releases/download/airsweep/Airsweep-1.2.0-win64.zip
+    InstallerSha256: CA36AA98B20426CB474585904DC48371459BF9FE15DEFD4609B023F4E27C6024
+ManifestType: installer
+ManifestVersion: 1.10.0

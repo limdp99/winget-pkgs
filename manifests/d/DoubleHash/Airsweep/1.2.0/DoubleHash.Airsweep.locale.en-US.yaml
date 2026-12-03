@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airsweep
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: DoubleHash
+PublisherUrl: https://doublehash.app
+PublisherSupportUrl: https://airsweep.telloo.io/feedback
+PrivacyUrl: https://doublehash.app/airsweep/privacy
+PackageName: Airsweep
+PackageUrl: https://doublehash.app/airsweep
+License: Proprietary
+LicenseUrl: https://doublehash.app/airsweep/terms
+Copyright: Copyright (c) DoubleHash
+ShortDescription: "Finds duplicate and similar photos so you keep one copy of each."
+Description: "Airsweep scans folders for exact duplicates and near-identical shots, groups them, suggests the one to keep and moves the rest to the Recycle Bin. Everything runs on the PC: no upload, no account, no ads."
+Tags:
+  - duplicate-finder
+  - photos
+  - cleanup
+  - similar-images
+  - disk-space
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
