@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Aircast
+PackageVersion: 1.2.1
+PackageLocale: en-US
+Publisher: DoubleHash
+PublisherUrl: https://doublehash.app
+PublisherSupportUrl: https://aircast.telloo.io/feedback
+PrivacyUrl: https://doublehash.app/aircast/privacy
+PackageName: Aircast
+PackageUrl: https://doublehash.app/aircast
+License: Proprietary
+LicenseUrl: https://doublehash.app/aircast/terms
+Copyright: Copyright (c) DoubleHash
+ShortDescription: "Screen recorder with automatic zoom, a built-in editor, local captions and MP4/GIF export."
+Description: "Aircast records the screen, a region or a window with system sound, microphone and camera, then adds automatic zoom on clicks, a smoothed cursor, backgrounds, trimming and speed changes in its editor. Captions are made on the device, silences and filler words can be cut, and sensitive text can be covered automatically. Exports MP4 and GIF. No account, no upload."
+Tags:
+  - screen-recorder
+  - screen-capture
+  - video-editor
+  - captions
+  - gif
+  - tutorial
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
