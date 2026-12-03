@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airdraw
+PackageVersion: 1.5.0
+PackageLocale: en-US
+Publisher: DoubleHash
+PublisherUrl: https://doublehash.app
+PublisherSupportUrl: https://airdraw.telloo.io/feedback
+PrivacyUrl: https://doublehash.app/airdraw/privacy
+PackageName: Airdraw
+PackageUrl: https://doublehash.app/airdraw
+License: Proprietary
+LicenseUrl: https://doublehash.app/airdraw/terms
+Copyright: Copyright (c) DoubleHash
+ShortDescription: "A fast drawing and painting app with layers, pressure-sensitive brushes and PSD support."
+Description: "Airdraw is a drawing and painting app for pen and mouse: pressure-sensitive brushes, layers with blend modes and clipping, fill, smudge, transform, and PSD import/export. Starts instantly, works offline, no account, no ads."
+Tags:
+  - drawing
+  - painting
+  - sketch
+  - layers
+  - brushes
+  - psd
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0

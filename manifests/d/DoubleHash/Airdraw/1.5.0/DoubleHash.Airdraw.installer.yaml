@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airdraw
+PackageVersion: 1.5.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: airdraw.exe
+    PortableCommandAlias: airdraw
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/limdp99/air-downloads/releases/download/airdraw/Airdraw-1.5.0-win64.zip
+    InstallerSha256: 0B8376B21DFA9325E1DC2103E9FF2AF98F4923EA7F9CE6BA1193135D142A39A0
+ManifestType: installer
+ManifestVersion: 1.10.0
