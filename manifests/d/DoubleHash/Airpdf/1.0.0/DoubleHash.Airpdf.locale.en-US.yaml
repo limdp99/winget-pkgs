@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airpdf
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: DoubleHash
+PublisherUrl: https://doublehash.app
+PublisherSupportUrl: https://airpdf.telloo.io/feedback
+PrivacyUrl: https://doublehash.app/airpdf/privacy
+PackageName: Airpdf
+PackageUrl: https://doublehash.app/airpdf
+License: Proprietary
+LicenseUrl: https://doublehash.app/airpdf/terms
+Copyright: Copyright (c) DoubleHash
+ShortDescription: "A fast PDF editor: read, mark up, fill in and sign for free; edit text, merge, redact and OCR with a one-time purchase."
+Description: "Airpdf opens PDFs quickly and does the everyday jobs without a subscription: read and search, highlight, notes, forms, signatures, page tools and printing are free. Editing the text on the page, merge and split, redaction that removes the content, OCR, export to Word and Markdown, compression and passwords need the full version, bought once. Everything runs on the PC: no upload, no account, no ads."
+Tags:
+  - pdf
+  - pdf-editor
+  - pdf-reader
+  - ocr
+  - redact
+  - sign
+  - merge
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0

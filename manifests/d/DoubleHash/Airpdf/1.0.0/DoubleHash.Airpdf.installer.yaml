@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airpdf
+PackageVersion: 1.0.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: airpdf.exe
+    PortableCommandAlias: airpdf
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/limdp99/air-downloads/releases/download/airpdf/Airpdf-1.0.0-win64.zip
+    InstallerSha256: 8E437EC07F9C189804695E469181033D08B46863DE454117DF2EE7D12C5EE6A4
+ManifestType: installer
+ManifestVersion: 1.10.0
