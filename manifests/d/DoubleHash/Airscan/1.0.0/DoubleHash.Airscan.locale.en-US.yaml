@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airscan
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: DoubleHash
+PublisherUrl: https://doublehash.app
+PublisherSupportUrl: https://airscan.telloo.io/feedback
+PrivacyUrl: https://doublehash.app/airscan/privacy
+PackageName: Airscan
+PackageUrl: https://doublehash.app/airscan
+License: Proprietary
+LicenseUrl: https://doublehash.app/airscan/terms
+Copyright: Copyright (c) DoubleHash
+ShortDescription: "Scanner app: straightens and crops pages by itself and saves tidy, searchable PDFs."
+Description: "Airscan works with the flatbed or feeder scanner Windows already knows (WIA). It finds the page on the glass, straightens, crops and cleans it up, and saves JPG, PNG, TIFF or one searchable PDF. Scanning and saving pictures are free; PDF, TIFF and reading text need the full version, bought once. Pages stay on the PC: no upload, no account, no ads."
+Tags:
+  - scanner
+  - scan
+  - wia
+  - pdf
+  - ocr
+  - document-scanner
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0

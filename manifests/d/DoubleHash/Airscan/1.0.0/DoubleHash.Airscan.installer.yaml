@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: DoubleHash.Airscan
+PackageVersion: 1.0.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: airscan.exe
+    PortableCommandAlias: airscan
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/limdp99/air-downloads/releases/download/airscan/Airscan-1.0.0-win64.zip
+    InstallerSha256: 1B37D265D202005FAFFCFCB67FCC0BB8B345726CD8B3AA4B6D8C5D083C23CCBD
+ManifestType: installer
+ManifestVersion: 1.10.0
